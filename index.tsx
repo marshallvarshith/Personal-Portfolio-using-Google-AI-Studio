@@ -559,7 +559,7 @@ const Certifications = () => {
               <div className="w-full h-1.5 bg-slate-800 rounded-full mt-3 overflow-hidden">
                 <div className="h-full bg-cyan-600 w-2/3"></div>
               </div>
-              <div className="text-xs text-cyan-600 mt-1 font-mono text-right">35% Complete</div>
+              <div className="text-xs text-cyan-600 mt-1 font-mono text-right">65% Complete</div>
             </div>
           </div>
         </div>
